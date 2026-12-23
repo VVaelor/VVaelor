@@ -40,8 +40,8 @@ I use this GitHub profile to document my university journey, develop practical p
 ## Connect With Me
 
 - GitHub: [@VVaelor](https://github.com/VVaelor)
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: [https://www.linkedin.com/in/bayarzaeem/]
 
 ---
 
-*Learning, building, and improving — one project at a time.*
+*elite in the making.*
